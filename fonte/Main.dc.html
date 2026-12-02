@@ -49,7 +49,7 @@ input,button,select{font-family:inherit}
 <ol style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 4px">
 <li>Preencha os dados do requerente, do representante e do empreendimento.</li>
 <li>Anexe cada documento no campo correspondente. O envio só é aceito com toda a documentação obrigatória.</li>
-<li>Após o envio, o processo é aberto no SEI (Sistema Eletrônico de Informações) e o número é enviado ao e-mail informado, em alguns minutos. Na reaprovação, os documentos são juntados ao processo original.</li>
+<li>Após o envio, a GEREST confere o pedido; conferido, o processo é aberto no SEI (Sistema Eletrônico de Informações) e o número é enviado ao e-mail informado. Na reaprovação, os documentos são juntados ao processo original.</li>
 </ol>
 </section>
 
@@ -387,7 +387,7 @@ input,button,select{font-family:inherit}
 <h2 style="margin: 0; font-size: 28px; font-weight: 700; color: #17602C">Pedido recebido</h2>
 <p style="margin: 0">Recebemos o requerimento e {{ totalAnexados }} documentos de <strong>{{ especificacao }}</strong>.</p>
 <sc-if value="{{ ehInicial }}" hint-placeholder-val="{{ true }}">
-<p style="margin: 0">O processo está em abertura no SEI. O número será enviado ao e-mail informado em alguns minutos, e o acompanhamento da análise é feito por ele.</p>
+<p style="margin: 0">Pedido recebido. A GEREST confere o pedido e, conferido, abre o processo no SEI. O número será enviado ao e-mail informado, e o acompanhamento da análise é feito por ele.</p>
 </sc-if>
 <sc-if value="{{ ehReaprovacao }}" hint-placeholder-val="{{ false }}">
 <p style="margin: 0">O processo SEI nº {{ processoOriginal }} será conferido. Confirmado o número, os documentos são juntados a ele e a confirmação é enviada ao e-mail informado. Se houver divergência, um analista da GEREST faz a conferência e entra em contato.</p>
